@@ -26,10 +26,6 @@ language: python
 min_language_version: '3'
 comments: []
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Listener
     description: Listener to use.
     required: true

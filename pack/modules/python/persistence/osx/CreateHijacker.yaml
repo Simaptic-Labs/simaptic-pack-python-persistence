@@ -34,10 +34,6 @@ comments:
   - comment
   - https://www.virusbulletin.com/virusbulletin/2015/03/dylib-hijacking-os-x
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Listener
     description: Listener to use.
     required: true

@@ -27,10 +27,6 @@ min_language_version: '2.6'
 comments:
   - https://support.apple.com/de-at/HT2420
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Password
     description: User password for sudo.
     required: true
