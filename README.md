@@ -1,4 +1,4 @@
-# empire-pack-python-persistence
+# simaptic-pack-python-persistence
 
 Python persistence modules
 

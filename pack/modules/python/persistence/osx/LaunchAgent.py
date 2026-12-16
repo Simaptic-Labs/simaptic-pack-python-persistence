@@ -32,7 +32,7 @@ class Module:
 
         # The plist is built on the agent with plistlib so the daemon path is
         # escaped correctly, and written straight to its final location: no
-        # /tmp staging, no chown, no shell (BC-SECURITY/Empire#828).
+        # /tmp staging, no chown, no shell (Simaptic-Labs/Empire#828).
         return ModuleResult(
             data=f"""
 import base64
