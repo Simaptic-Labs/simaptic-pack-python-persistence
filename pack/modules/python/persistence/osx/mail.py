@@ -2,8 +2,8 @@ from random import choice
 from string import ascii_uppercase
 from time import time
 
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
 
 
 class Module:

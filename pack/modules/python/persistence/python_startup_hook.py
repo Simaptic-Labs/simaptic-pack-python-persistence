@@ -1,8 +1,8 @@
 import re
 
-from empire.server.core.exceptions import ModuleValidationException
-from empire.server.core.module_context import ModuleContext
-from empire.server.core.module_models import ModuleResult
+from simaptic.server.core.exceptions import ModuleValidationException
+from simaptic.server.core.module_context import ModuleContext
+from simaptic.server.core.module_models import ModuleResult
 
 # Matches the Empire Python listener launcher shell wrapper. All known
 # listeners (http, http_malleable, http_hop, smb, http_foreign, etc.)
